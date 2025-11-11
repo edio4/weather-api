@@ -1,0 +1,70 @@
+/* Global styles */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #74ABE2, #5563DE);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Main container */
+.app {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 40px 50px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  width: 350px;
+}
+
+/* Title */
+.app h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+/* Search bar */
+.app input {
+  width: 70%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  margin-right: 10px;
+  font-size: 1rem;
+}
+
+/* Button */
+.app button {
+  padding: 10px 15px;
+  background-color: #00bfff;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.app button:hover {
+  background-color: #0099cc;
+  transform: scale(1.05);
+}
+
+/* Weather info */
+.app p {
+  font-size: 1.1rem;
+  margin: 8px 0;
+}
+
+/* Error message */
+.app h1:last-child {
+  color: #ffdddd;
+  font-size: 1.2rem;
+}
